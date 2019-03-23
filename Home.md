@@ -67,7 +67,7 @@ For Windows:
 
 Note: the default compiler is g++
 
-### Example build library
+### Example default build library
 ```
 git submodule update --init --recursive
 mkdir build
