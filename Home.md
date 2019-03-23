@@ -66,3 +66,14 @@ For Windows:
 | Run pipelines | `pipelines <compiler>` |
 
 Note: the default compiler is g++
+
+### Example build library
+```
+git submodule update --init --recursive
+mkdir build
+cd build
+cmake ..
+cmake --build . --config Release -- -j2
+./bin/test_target
+./bin/benchmark_target
+```
